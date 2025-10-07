@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Durga🎂</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-image: url(images/D4.jpg);
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        h1 {
+            font-size: 3em;
+            color: #fff;
+            margin-top: 50px;
+            text-shadow: 2px 2px 8px #ff6699;
+        }
+
+        p {
+            font-size: 1.2em;
+            font-weight: 400;
+            color: white;
+            margin: 20px auto;
+            width: 80%;
+            text-shadow: 1px 1px 5px black;
+        }
+
+        .gallery img {
+            width: 250px;
+            height: 250px;
+            margin: 10px;
+            border-radius: 15px;
+            border: 3px solid #fff;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        .message,
+        .form-box {
+            background: rgba(0, 0, 0, 0.5);
+            margin: 30px auto;
+            width: 80%;
+            padding: 20px;
+            border-radius: 15px;
+            color: white;
+        }
+
+        input[type=text],
+        textarea {
+            width: 80%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 2px solid #fff;
+            border-radius: 8px;
+        }
+
+        input[type=submit] {
+            background-color: #ff6699;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        input[type=submit]:hover {
+            background-color: #ff3366;
+        }
+
+        /* Snow styling */
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            color: #fff;
+            font-size: 1em;
+            user-select: none;
+            pointer-events: none;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(100vh);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🎉 Happy Birthday Durga 🎂</h1>
+    <p>Wishing you all the happiness, love, and success in the world.
+        May your special day be as wonderful as you are 💖</p>
+
+    <!-- Photo Gallery -->
+    <div class="gallery">
+        <img src="images/D1.jpg">
+        <img src="images/D2.jpg">
+        <img src="images/D3.jpg">
+    </div>
+
+    <!-- Birthday Message -->
+    <div class="message">
+        <h2 style="color: pink;">💌 My Special Message 💌</h2>
+        <p>
+            🌸✨ Happy Birthday, Durga! ✨🌸
+            Happy Birthday sis 🎂💖🎉 You’re my best friend, my partner in crime 🤗✨ May your day be full of love,
+            laughter, and cake 🍰🥳💐 Love you always 💕 You deserve all the happiness in the world 🌸🌟 May this year
+            bring you success, endless smiles, and beautiful memories 🎀💫
+        </p>
+    </div>
+
+    <!-- Wishes Form -->
+    <div class="form-box">
+        <h2 style="color:pink;">Send Your Wishes 🎁</h2>
+        <form onsubmit="alert('🎉 Your wish has been sent!'); return false;">
+            <input type="text" placeholder="Your Name"><br>
+            <textarea rows="4" placeholder="Write your birthday wish..."></textarea><br>
+            <input type="submit" value="Send Wish">
+        </form>
+    </div>
+
+    <!-- Snow Script -->
+    <script>
+        function createSnowflake() {
+            const snowflake = document.createElement("div");
+            snowflake.classList.add("snowflake");
+            snowflake.textContent = "❄";
+            snowflake.style.left = Math.random() * window.innerWidth + "px";
+            snowflake.style.fontSize = Math.random() * 20 + 10 + "px";
+            snowflake.style.animationDuration = Math.random() * 5 + 5 + "s";
+            document.body.appendChild(snowflake);
+            setTimeout(() => { snowflake.remove(); }, 10000);
+        }
+        setInterval(createSnowflake, 200);
+    </script>
+
+</body>
+
+</html>
